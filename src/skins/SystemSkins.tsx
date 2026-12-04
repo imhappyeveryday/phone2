@@ -305,6 +305,7 @@ export function CameraSkin(p: Props) {
 export function SafariSkin(p: Props) {
   const [q, setQ] = useState(""),
     [tab, setTab] = useState("书签");
+  const isNaver = p.name === "NAVER";
   const items = p.items
     .filter((i) =>
       (i.title + i.body + meta(i, "url"))
@@ -320,6 +321,84 @@ export function SafariSkin(p: Props) {
     <div className="catalog-skin native-safari">
       <Header p={p} />
       <div className="catalog-scroll">
+        {isNaver && (
+          <div style={{ padding: "8px 0 12px" }}>
+            <div
+              style={{
+                display: "flex",
+                alignItems: "center",
+                gap: 8,
+                border: "2px solid #03C75A",
+                borderRadius: 24,
+                padding: "6px 12px",
+                background: "#fff",
+              }}
+            >
+              <span
+                style={{
+                  display: "inline-flex",
+                  alignItems: "center",
+                  justifyContent: "center",
+                  width: 24,
+                  height: 24,
+                  borderRadius: 6,
+                  background: "#03C75A",
+                  color: "#fff",
+                  fontWeight: 900,
+                  fontSize: 15,
+                  flexShrink: 0,
+                }}
+              >
+                N
+              </span>
+              <input
+                value={q}
+                onChange={(e) => setQ(e.target.value)}
+                placeholder="NAVER 搜索..."
+                style={{
+                  flex: 1,
+                  border: "none",
+                  outline: "none",
+                  background: "transparent",
+                  fontSize: 14,
+                  color: "#111",
+                }}
+              />
+              <Search size={16} color="#03C75A" />
+            </div>
+            <div
+              style={{
+                display: "flex",
+                flexWrap: "wrap",
+                gap: 6,
+                marginTop: 8,
+              }}
+            >
+              {["怎么办生日派对", "番茄意面做法", "附近未关门蛋糕店"].map(
+                (tag) => (
+                  <button
+                    key={tag}
+                    type="button"
+                    onClick={() => setQ(tag)}
+                    style={{
+                      border: "1px solid #03C75A",
+                      background:
+                        q === tag ? "#03C75A" : "rgba(3, 199, 90, 0.08)",
+                      color: q === tag ? "#fff" : "#03C75A",
+                      borderRadius: 999,
+                      padding: "4px 10px",
+                      fontSize: 12,
+                      fontWeight: 600,
+                      cursor: "pointer",
+                    }}
+                  >
+                    #{tag}
+                  </button>
+                ),
+              )}
+            </div>
+          </div>
+        )}
         <h1>{tab}</h1>
         <div className="safari-favorites">
           {items.map((i) => (
@@ -851,15 +930,128 @@ function LocationMap({
 }
 export function MapsSkin(p: Props) {
   const { q, setQ, items } = useContent(p, "地点");
+  const isNaverMap = p.name === "NAVER Map";
   return (
     <div className="catalog-skin native-maps">
       <Header p={p} />
-      <LocationMap items={items} onItem={p.onItem} />
+      <div
+        style={
+          isNaverMap
+            ? {
+                position: "relative",
+                border: "2px solid #03C75A",
+                borderRadius: 14,
+                overflow: "hidden",
+              }
+            : undefined
+        }
+      >
+        {isNaverMap && (
+          <div
+            style={{
+              position: "absolute",
+              top: 8,
+              left: 8,
+              zIndex: 2,
+              display: "inline-flex",
+              alignItems: "center",
+              gap: 5,
+              background: "#03C75A",
+              color: "#fff",
+              borderRadius: 999,
+              padding: "3px 10px",
+              fontSize: 11,
+              fontWeight: 700,
+              boxShadow: "0 2px 6px rgba(0,0,0,0.18)",
+            }}
+          >
+            <span>N</span>
+            <span>NAVER 지도</span>
+          </div>
+        )}
+        <LocationMap items={items} onItem={p.onItem} />
+      </div>
       <div className="map-sheet">
-        <SearchBox value={q} set={setQ} placeholder="搜索虚构地点" />
+        <div
+          style={
+            isNaverMap
+              ? {
+                  display: "flex",
+                  alignItems: "center",
+                  gap: 6,
+                  border: "2px solid #03C75A",
+                  borderRadius: 12,
+                  padding: "2px 6px",
+                }
+              : undefined
+          }
+        >
+          {isNaverMap && (
+            <span
+              style={{
+                display: "inline-flex",
+                alignItems: "center",
+                justifyContent: "center",
+                width: 22,
+                height: 22,
+                borderRadius: 6,
+                background: "#03C75A",
+                color: "#fff",
+                fontWeight: 900,
+                fontSize: 13,
+                flexShrink: 0,
+              }}
+            >
+              N
+            </span>
+          )}
+          <div style={isNaverMap ? { flex: 1, minWidth: 0 } : undefined}>
+            <SearchBox
+              value={q}
+              set={setQ}
+              placeholder={isNaverMap ? "NAVER 地图搜索地点" : "搜索虚构地点"}
+            />
+          </div>
+        </div>
         <div className="map-places">
           {items.map((i) => (
-            <Row key={i.id} item={i} onItem={p.onItem} leading={<MapPin />} />
+            isNaverMap ? (
+              <div
+                key={i.id}
+                style={{
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "space-between",
+                  gap: 8,
+                  borderLeft: "3px solid #03C75A",
+                  paddingLeft: 6,
+                }}
+              >
+                <div style={{ flex: 1, minWidth: 0 }}>
+                  <Row item={i} onItem={p.onItem} leading={<MapPin />} />
+                </div>
+                {(meta(i, "status") || meta(i, "distance")) && (
+                  <span
+                    style={{
+                      fontSize: 11,
+                      fontWeight: 600,
+                      color: "#03C75A",
+                      background: "rgba(3, 199, 90, 0.1)",
+                      padding: "2px 7px",
+                      borderRadius: 999,
+                      whiteSpace: "nowrap",
+                      marginRight: 8,
+                    }}
+                  >
+                    {[meta(i, "status"), meta(i, "distance")]
+                      .filter(Boolean)
+                      .join(" · ")}
+                  </span>
+                )}
+              </div>
+            ) : (
+              <Row key={i.id} item={i} onItem={p.onItem} leading={<MapPin />} />
+            )
           ))}
         </div>
       </div>
