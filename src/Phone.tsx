@@ -141,6 +141,8 @@ function PhoneRuntime({
   const [recent, setRecent] = useState<string[]>([]);
   const appSnapshots = useRef(new Map<string, HTMLElement>());
   const [banner, setBanner] = useState("");
+const [lockHint, setLockHint] = useState("");
+  const [dismissedEnding, setDismissedEnding] = useState(0);
   const noticesSeen = useRef(0);
   const [contextApp, setContextApp] = useState("");
   const [deviceScale, setDeviceScale] = useState(0.84);
@@ -243,6 +245,7 @@ function PhoneRuntime({
     }, 1000);
     return () => clearInterval(interval);
   }, [creator, ready, work.id, work.updatedAt]);
+useEffect(() => { if (!lockHint) return; const t = setTimeout(() => setLockHint(""), 3000); return () => clearTimeout(t); }, [lockHint]);
   const event = (event: string, target: string) => {
     if (!creator) update(dispatch(work, runtimeRef.current, event, target));
   };
@@ -267,6 +270,7 @@ function PhoneRuntime({
   };
   const open = (id: string) => {
     if (!work.apps.some((a) => a.id === id && a.installed)) return;
+if (!creator && String(s.variables.lockedApps || "").split(",").map((v) => v.trim()).filter(Boolean).includes(id)) { setLockHint(String(s.variables.lockHint || "请先完成当前阶段后再解锁")); return; }
     setApp(id);
     setKeyboard(false);
     setRecent((v) => [id, ...v.filter((a) => a !== id)].slice(0, 8));
@@ -291,6 +295,7 @@ function PhoneRuntime({
     if (app && !work.apps.some((a) => a.id === app && a.installed)) setApp("");
   }, [app, work.apps]);
   const displayTime = creator ? work.phone.time : s.time || work.phone.time;
+const statusBarTime = (() => { if (!/(SKT|KT|LG|5G)/i.test(work.phone.network || "")) return displayTime; const m = /^(\d{1,2}):(\d{2})$/.exec(displayTime.trim()); if (!m) return displayTime; const h = Number(m[1]); return `${h < 12 ? "오전" : "오후"} ${h % 12 === 0 ? 12 : h % 12}:${m[2]}`; })();
   const plugin = getApp(app);
   useEffect(() => {
     const count = s.notifications.length;
@@ -394,7 +399,7 @@ function PhoneRuntime({
               className="status-time"
               aria-label="通知中心"
             >
-              {displayTime}
+              {statusBarTime}
               <StatusGlyph kind="silent" />
             </button>
             <div className="dynamic-island" />
@@ -404,6 +409,7 @@ function PhoneRuntime({
               aria-label="控制中心"
             >
               <StatusGlyph kind="cellular" />
+             {work.phone.network && <span className="signal-network" style={{ fontSize: 10, fontWeight: 600 }}>{work.phone.network}</span>}
               <StatusGlyph kind="wifi" />
               <span
                 className={`ios-battery${work.phone.battery <= 20 ? " low-battery" : ""}`}
@@ -413,6 +419,7 @@ function PhoneRuntime({
               </span>
             </button>
           </div>
+{lockHint && <div className="lock-hint-banner" style={{ position: "absolute", top: 56, left: 16, right: 16, zIndex: 80, background: "rgba(17, 24, 39, 0.92)", color: "#fff", borderRadius: 12, padding: "10px 14px", fontSize: 12, textAlign: "center", boxShadow: "0 6px 20px rgba(0,0,0,0.28)" }}>{lockHint}</div>}
           <AnimatePresence mode="wait">
             {locked && !(quickCamera && app === "camera") ? (
               <DeviceLock
@@ -475,6 +482,8 @@ function PhoneRuntime({
                     );
                   }}
                   work={work}
+choices={creator ? [] : s.choices}
+onChoose={(target) => update(choose(work, s, target))}
                 />
               </AppWindow>
             ) : (
@@ -577,7 +586,7 @@ function PhoneRuntime({
               )}
             </div>
           )}
-          {!creator && s.choices.length > 0 && !locked && (
+          {!creator && s.choices.length > 0 && !locked && app !== "kakao" && (
             <div className="story-overlay">
               <span className="eyebrow">故事来到一个岔路口</span>
               <h3>你会如何选择？</h3>
@@ -592,7 +601,7 @@ function PhoneRuntime({
               ))}
             </div>
           )}
-          {!creator && s.endings.length > 0 && !locked && (
+          {!creator && s.endings.length > dismissedEnding && !locked && (
             <div className="story-overlay ending">
               <span className="eyebrow">ENDING · {s.endings.length}</span>
               <h2>故事在这里停泊。</h2>
@@ -602,12 +611,15 @@ function PhoneRuntime({
                   update(dispatch(work, initialRuntime(work), "start"));
                   setApp("");
                   setLocked(true);
+setDismissedEnding(0);
                 }}
               >
                 重新开始
               </button>
+<button type="button" onClick={() => setDismissedEnding(s.endings.length)}>继续探索手机</button>
             </div>
           )}
+{!creator && s.endings.length > 0 && s.endings.length <= dismissedEnding && !locked && (<button type="button" onClick={() => setDismissedEnding(0)} style={{ position: "absolute", bottom: 18, left: "50%", transform: "translateX(-50%)", zIndex: 75, background: "rgba(17, 24, 39, 0.88)", color: "#fff", border: "1px solid rgba(255,255,255,0.2)", borderRadius: 999, padding: "7px 14px", fontSize: 12, cursor: "pointer", whiteSpace: "nowrap" }}>查看结局 / 重新开始</button>)}
           {!creator && s.incomingCall && (
             <div className="incoming-call-screen">
               <small>
@@ -866,6 +878,8 @@ function AppContent({
   onBack,
   onSettings,
   onUi,
+  choices,
+  onChoose,
   work,
 }: {
   app: AppPlugin;
@@ -879,6 +893,8 @@ function AppContent({
   onBack: () => void;
   onSettings?: () => void;
   onUi?: (key: string, value: UiValue) => void;
+  choices?: { label: string; target: string }[];
+  onChoose?: (target: string) => void;
   work: Work;
 }) {
   const [detail, setDetail] = useState<Item | null>(null);
@@ -986,6 +1002,8 @@ function AppContent({
         <div className="catalog-slot" hidden={!!detail}>
           <Suspense fallback={<div className="catalog-loading">正在打开…</div>}>
             <Skin
+             choices={choices}
+             onChoose={onChoose}
               appId={app.id}
               owner={work.phone.owner}
               virtualTime={state.time}
