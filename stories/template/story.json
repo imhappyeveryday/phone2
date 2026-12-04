@@ -458,7 +458,9 @@
   "variables": {
     "stage": 1,
     "memoChecked": false,
-    "cakeType": ""
+    "cakeType": "",
+    "lockedApps": "safari,maps,notes,phone,photos,twitter,instagram,calendar,clock",
+    "lockHint": "请先在 KakaoTalk《旺乎生日惊喜群》发出第一条消息"
   },
   "events": [
     {
@@ -502,7 +504,8 @@
           "type": "ending",
           "key": "",
           "value": "彩蛋结局（游戏失败）《各自单排的 2 月 3 日》：你回了一句“随便，不行各自点外卖打排位吧”。Bang和Wolf当场吐槽散伙，生日派对还没开始就黄了。（关闭后仍可继续探索手机）"
-        }
+        },
+        { "type": "variable", "key": "lockedApps", "value": "" }
       ]
     },
     {
@@ -539,7 +542,9 @@
           "type": "notification",
           "key": "",
           "value": "备忘录：已生成《2月3日旺乎生日派对清单》，请先去备忘录核对"
-        }
+        },
+        { "type": "variable", "key": "lockedApps", "value": "safari,maps,phone,photos,twitter,instagram,calendar,clock" },
+        { "type": "variable", "key": "lockHint", "value": "请先去《备忘录》填写并核对派对清单" }
       ]
     },
     {
@@ -576,7 +581,9 @@
           "type": "notification",
           "key": "",
           "value": "备忘录：已生成《2月3日旺乎生日派对清单》，请先去备忘录核对"
-        }
+        },
+        { "type": "variable", "key": "lockedApps", "value": "safari,maps,phone,photos,twitter,instagram,calendar,clock" },
+        { "type": "variable", "key": "lockHint", "value": "请先去《备忘录》填写并核对派对清单" }
       ]
     },
     {
@@ -595,7 +602,9 @@
           "type": "notification",
           "key": "",
           "value": "KakaoTalk：韩旺乎 (Peanut) 发来私聊"
-        }
+        },
+        { "type": "variable", "key": "lockedApps", "value": "" },
+        { "type": "variable", "key": "lockHint", "value": "" }
       ]
     },
     {
@@ -626,7 +635,8 @@
           "type": "ending",
           "key": "",
           "value": "彩蛋结局（游戏失败）《过度客气的边界感》：你的回复太官方生分，瞬间触发了旺乎的J人边界感：“哥你刚打完比赛太累了，我还是不打扰了。”（关闭后仍可继续探索手机）"
-        }
+        },
+        { "type": "variable", "key": "lockedApps", "value": "" }
       ]
     },
     {
@@ -777,7 +787,8 @@
           "type": "ending",
           "key": "",
           "value": "彩蛋结局（游戏失败）《没有蛋糕的烤芝士之夜》：你选了旺乎完全不爱的重口蛋糕，拆盒后大家面面相觑，最后只能尴尬地分食冰箱翻出的未拆封烤芝士。（关闭后仍可继续探索手机）"
-        }
+        },
+        { "type": "variable", "key": "lockedApps", "value": "" }
       ]
     },
     {
