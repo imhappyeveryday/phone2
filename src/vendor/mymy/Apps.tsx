@@ -67,6 +67,10 @@ export function MymyKakao(p: SkinProps) {
     [draft, setDraft] = useState(""),
     [query, setQuery] = useState(""),
     [menu, setMenu] = useState(false);
+  const [showDrafts, setShowDrafts] = useState(false);
+  useEffect(() => {
+    setShowDrafts(false);
+  }, [p.choices?.length, p.thread]);
   const list = grouped(p.items),
     messages = [
       ...p.items.filter((i) => i.title === p.thread),
@@ -114,7 +118,7 @@ export function MymyKakao(p: SkinProps) {
               </button>
             </span>
           </header>
-          <div className="msgs kk" ref={scroll}>
+          <div className="msgs kk" ref={scroll} style={{ background: "#BACEE0" }}>
             {messages.map((m, i) => {
               const run = messageRun(messages, i);
               return (
@@ -136,7 +140,7 @@ export function MymyKakao(p: SkinProps) {
                   )}
                   {m.outgoing && run.last && (
                     <span className="kzt">
-                      {m.meta.unread || ""}
+                      {m.meta.unread ? <span style={{ color: "#FFE812", fontWeight: 700, textShadow: "0 0 1px rgba(0,0,0,0.4)" }}>{m.meta.unread}</span> : ""}
                       <br />
                       {m.time.slice(-5)}
                     </span>
@@ -144,6 +148,7 @@ export function MymyKakao(p: SkinProps) {
                   <button
                     className={"kzbub" + (m.media ? " kzimg" : "")}
                     onClick={() => m.meta.local !== "true" && read(p, m)}
+                  style={m.outgoing && !m.media ? { background: "#FEE500", color: "#191919" } : undefined}
                   >
                     {m.media ? <Media item={m} /> : m.body}
                   </button>
@@ -155,6 +160,50 @@ export function MymyKakao(p: SkinProps) {
             })}
             {!messages.length && <Blank />}
           </div>
+        {showDrafts && p.choices && p.choices.length > 0 && (
+          <div
+            className="kzdrafts"
+            style={{
+              background: "#f5f5f5",
+              borderTop: "1px solid #e0e0e0",
+              padding: "8px 10px",
+              display: "flex",
+              flexDirection: "column",
+              gap: "6px",
+            }}
+          >
+            {p.choices.map((c, idx) => (
+              <button
+                key={idx}
+                type="button"
+                style={{
+                  background: "#FEE500",
+                  color: "#191919",
+                  border: "none",
+                  borderRadius: "8px",
+                  padding: "8px 12px",
+                  textAlign: "left",
+                  fontSize: "13px",
+                  cursor: "pointer",
+                }}
+                onClick={() => {
+                  setSent([
+                    ...sent,
+                    JSON.stringify([
+                      p.thread,
+                      c.label,
+                      p.virtualTime || "14:10",
+                    ]),
+                  ]);
+                  setShowDrafts(false);
+                  p.onChoose?.(c.target);
+                }}
+              >
+                {c.label}
+              </button>
+            ))}
+          </div>
+        )}
           <form
             className="kzinp"
             onSubmit={(e) => {
@@ -181,10 +230,11 @@ export function MymyKakao(p: SkinProps) {
             </button>
             <input
               aria-label="KKT消息"
-              placeholder="输入消息"
+              placeholder={p.choices && p.choices.length > 0 ? "点击选择回复草稿..." : "输入消息"}
               value={draft}
               maxLength={2000}
-              onChange={(e) => setDraft(e.target.value)}
+              onChange={(e) => setDraft(e.target.value)
+            onClick={() => p.choices && p.choices.length > 0 && setShowDrafts((v) => !v)}}
             />
             <Smile size={22} />
             <button
