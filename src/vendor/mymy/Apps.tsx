@@ -192,7 +192,7 @@ export function MymyKakao(p: SkinProps) {
                     JSON.stringify([
                       p.thread,
                       c.label,
-                      p.virtualTime || "14:10",
+                      String(p.virtualTime || "14:10"),
                     ]),
                   ]);
                   setShowDrafts(false);
@@ -214,7 +214,7 @@ export function MymyKakao(p: SkinProps) {
                   JSON.stringify([
                     p.thread,
                     draft.trim(),
-                    p.virtualTime || "09:41",
+                    String(p.virtualTime || "09:41"),
                   ]),
                 ]);
                 setDraft("");
@@ -233,8 +233,8 @@ export function MymyKakao(p: SkinProps) {
               placeholder={p.choices && p.choices.length > 0 ? "点击选择回复草稿..." : "输入消息"}
               value={draft}
               maxLength={2000}
-              onChange={(e) => setDraft(e.target.value)
-            onClick={() => p.choices && p.choices.length > 0 && setShowDrafts((v) => !v)}}
+              onChange={(e) => setDraft(e.target.value)}
+              onClick={() => p.choices && p.choices.length > 0 && setShowDrafts((v) => !v)}
             />
             <Smile size={22} />
             <button
