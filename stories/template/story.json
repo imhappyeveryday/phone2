@@ -1,699 +1,1121 @@
 {
   "scriptVersion": 1,
-  "id": "ui-test-phone-v2",
-  "title": "捡手机",
-  "description": "仅用于界面测试，不含剧情",
-  "revision": 2,
+  "id": "faker-peanut-birthday-2026",
+  "title": "2月1日的生日惊喜：李相赫的手机",
+  "description": "第一人称代入李相赫（Faker），从2026年2月1日在“旺乎生日惊喜群”问大家意见开始，按时间轴顺序筹备并举办韩旺乎（Peanut）家生日派对的全过程。",
+  "revision": 1,
   "phone": {
-    "owner": "机主",
-    "date": "2026-10-25",
-    "time": "09:41",
-    "battery": 94,
-    "network": "5G",
-    "wallpaper": "apple-wwdc26"
+    "owner": "이상혁 (Faker)",
+    "date": "2026-02-01",
+    "time": "14:10",
+    "passcode": "",
+    "wallpaper": "apple-wwdc26",
+    "theme": "light",
+    "battery": 92,
+    "network": "SKT 5G",
+    "notifications": true
   },
   "installedApps": [
-    "appstore",
     {
-      "id": "wechat",
-      "name": "微信",
+      "id": "kakao",
+      "name": "KakaoTalk",
       "installed": true,
       "visible": true,
-      "dock": false,
-      "folder": "",
-      "icon": ""
+      "dock": true
     },
     {
-      "id": "douyin",
-      "name": "抖音",
+      "id": "safari",
+      "name": "NAVER",
       "installed": true,
       "visible": true,
-      "dock": false,
-      "folder": "",
-      "icon": ""
+      "dock": true
     },
-    "phone",
-    "messages",
-    "contacts",
-    "photos",
     {
-      "id": "camera",
-      "name": "相机",
+      "id": "maps",
+      "name": "NAVER Map",
       "installed": true,
       "visible": true,
-      "dock": true,
-      "folder": "",
-      "icon": ""
+      "dock": true
     },
-    "safari",
-    "notes",
+    {
+      "id": "notes",
+      "name": "备忘录",
+      "installed": true,
+      "visible": true,
+      "dock": true
+    },
+    {
+      "id": "phone",
+      "name": "电话",
+      "installed": true,
+      "visible": true,
+      "dock": false
+    },
+    {
+      "id": "photos",
+      "name": "相册",
+      "installed": true,
+      "visible": true,
+      "dock": false
+    },
+    {
+      "id": "twitter",
+      "name": "X",
+      "installed": true,
+      "visible": true,
+      "dock": false
+    },
+    {
+      "id": "instagram",
+      "name": "Instagram",
+      "installed": true,
+      "visible": true,
+      "dock": false
+    },
     "calendar",
-    "mail",
     "clock",
-    "reminders",
-    "files",
-    "music",
-    "maps",
-    "weather",
-    "wallet",
-    "health",
-    "find",
-    "calculator",
     "settings",
-    "qq",
-    "weibo",
-    "redbook",
-    "bilibili",
-    "alipay",
-    "taobao",
-    "netease",
-    "delivery",
-    "forum",
-    "whatsapp",
-    "instagram",
-    "tiktok",
-    "twitter",
-    "telegram",
-    "discord",
-    "youtube",
-    "line",
-    "snapchat",
-    "facebook",
-    "messenger",
-    "reddit",
-    "spotify",
-    "netflix",
-    "pinterest",
-    "threads",
-    "kakao"
+    "appstore"
   ],
   "contacts": [
     {
-      "id": "test-contact",
-      "name": "测试联系人",
-      "phone": "",
-      "bio": "这是一条测试内容。"
+      "id": "peanut",
+      "name": "韩旺乎 (Peanut)",
+      "phone": "010-1998-0203",
+      "bio": "在别人面前边界感拉满的J人，在相赫哥面前会撒娇、毫不掩饰崇拜。"
+    },
+    {
+      "id": "bang",
+      "name": "裴俊植 (Bang)",
+      "phone": "010-1996-0518",
+      "bio": "永远第一个起哄，拉志宣进群出主意。"
+    },
+    {
+      "id": "wolf",
+      "name": "李在宛 (Wolf)",
+      "phone": "010-1996-0909",
+      "bio": "吐槽技能拉满，嘴上说不来但还是被摇过来了。"
+    },
+    {
+      "id": "huni",
+      "name": "许胜勋 (Huni)",
+      "phone": "010-1997-1225",
+      "bio": "料理对决气氛组。"
+    },
+    {
+      "id": "untara",
+      "name": "朴义真 (Untara)",
+      "phone": "010-1996-1231",
+      "bio": "桌游与DNF常驻选手。"
+    },
+    {
+      "id": "sky",
+      "name": "金河那 (Sky)",
+      "phone": "010-1998-0717",
+      "bio": "默默跟团的老友。"
+    },
+    {
+      "id": "jisun",
+      "name": "朴志宣 (Jisun)",
+      "phone": "010-1995-0412",
+      "bio": "被Bang拉进群的金牌策划。"
+    },
+    {
+      "id": "josh",
+      "name": "安雄基 (Josh)",
+      "phone": "010-1989-1104",
+      "bio": "唯一有社会性的成年人，T1股东群救场王。"
+    },
+    {
+      "id": "t1chef",
+      "name": "T1食堂大厨",
+      "phone": "010-2026-0888",
+      "bio": "T1大楼食堂主厨，紧急联系中。"
     }
   ],
   "chats": [
     {
-      "id": "test-chat-messages",
-      "app": "messages",
-      "title": "测试会话",
-      "participants": [
-        "owner",
-        "test-contact"
-      ],
-      "messages": [
-        {
-          "id": "test-message-messages",
-          "body": "这是一条测试消息。",
-          "senderId": "test-contact"
-        }
-      ]
-    },
-    {
-      "id": "test-chat-wechat",
-      "app": "wechat",
-      "title": "测试会话",
-      "participants": [
-        "owner",
-        "test-contact"
-      ],
-      "messages": [
-        {
-          "id": "test-message-wechat",
-          "body": "这是一条测试消息。",
-          "senderId": "test-contact"
-        }
-      ]
-    },
-    {
-      "id": "test-chat-qq",
-      "app": "qq",
-      "title": "测试会话",
-      "participants": [
-        "owner",
-        "test-contact"
-      ],
-      "messages": [
-        {
-          "id": "test-message-qq",
-          "body": "这是一条测试消息。",
-          "senderId": "test-contact"
-        }
-      ]
-    },
-    {
-      "id": "test-chat-whatsapp",
-      "app": "whatsapp",
-      "title": "测试会话",
-      "participants": [
-        "owner",
-        "test-contact"
-      ],
-      "messages": [
-        {
-          "id": "test-message-whatsapp",
-          "body": "这是一条测试消息。",
-          "senderId": "test-contact"
-        }
-      ]
-    },
-    {
-      "id": "test-chat-telegram",
-      "app": "telegram",
-      "title": "测试会话",
-      "participants": [
-        "owner",
-        "test-contact"
-      ],
-      "messages": [
-        {
-          "id": "test-message-telegram",
-          "body": "这是一条测试消息。",
-          "senderId": "test-contact"
-        }
-      ]
-    },
-    {
-      "id": "test-chat-discord",
-      "app": "discord",
-      "title": "测试会话",
-      "participants": [
-        "owner",
-        "test-contact"
-      ],
-      "messages": [
-        {
-          "id": "test-message-discord",
-          "body": "这是一条测试消息。",
-          "senderId": "test-contact"
-        }
-      ]
-    },
-    {
-      "id": "test-chat-line",
-      "app": "line",
-      "title": "测试会话",
-      "participants": [
-        "owner",
-        "test-contact"
-      ],
-      "messages": [
-        {
-          "id": "test-message-line",
-          "body": "这是一条测试消息。",
-          "senderId": "test-contact"
-        }
-      ]
-    },
-    {
-      "id": "test-chat-messenger",
-      "app": "messenger",
-      "title": "测试会话",
-      "participants": [
-        "owner",
-        "test-contact"
-      ],
-      "messages": [
-        {
-          "id": "test-message-messenger",
-          "body": "这是一条测试消息。",
-          "senderId": "test-contact"
-        }
-      ]
-    },
-    {
-      "id": "test-chat-kakao",
+      "id": "chat-birthday-group",
       "app": "kakao",
-      "title": "测试会话",
+      "title": "旺乎生日惊喜群",
       "participants": [
         "owner",
-        "test-contact"
+        "huni",
+        "bang",
+        "untara",
+        "sky",
+        "wolf"
       ],
       "messages": [
         {
-          "id": "test-message-kakao",
-          "body": "这是一条测试消息。",
-          "senderId": "test-contact"
+          "id": "kkt-group-init",
+          "senderId": "bang",
+          "body": "相赫啊，昨天1月31号打完比赛确定赛程了，群建好了，你作为东道主先发句话问问大家2月3号怎么搞？"
         },
         {
-          "id": "test-reply-kakao",
-          "body": "这是一条测试回复。",
-          "senderId": "owner"
+          "id": "kkt-group-s1-plan",
+          "senderId": "jisun",
+          "body": "【Bang邀请朴志宣加入了群聊】大家好！我觉得可以搞个料理对决＋打游戏＋桌游！对吧大家？（没人提蛋糕的事）"
+        },
+        {
+          "id": "kkt-group-s1-wolf-leave",
+          "senderId": "wolf",
+          "body": "2月3号我有事就不去了哈，祝你们玩得开心~（李在宛已退出群聊）"
+        },
+        {
+          "id": "kkt-group-s3-cake-video",
+          "senderId": "huni",
+          "body": "【视频：9点40分·李相赫家最顶层客厅】雄基哥带着草莓蛋糕救场成功！大家围着蜡烛唱完生日歌，旺乎笑着一口吹灭了蜡烛！"
+        },
+        {
+          "id": "kkt-group-s4-cooking-war",
+          "senderId": "bang",
+          "body": "【料理对决结果出炉】大家都在装DNF，就相赫这小子一个人躲在厨房煮番茄意面！不过说实话，旺乎你打分也太偏心相赫了吧？！"
+        },
+        {
+          "id": "kkt-group-s5-allnighter",
+          "senderId": "untara",
+          "body": "【凌晨04:18】全员回游戏房开黑《幸福工坊》！Wolf你不是说不来吗怎么比谁都精神？天快亮了再来一把！"
+        },
+        {
+          "id": "kkt-group-s6-piano-spy",
+          "senderId": "wolf",
+          "body": "【凌晨06:05 · 偷拍视频】笑死，相赫哥趁天亮前在最顶层弹钢琴，刚还演示了一波安蓓萨极致速刷打野，旁边某人眼睛都要看直了。"
+        }
+      ]
+    },
+    {
+      "id": "chat-peanut",
+      "app": "kakao",
+      "title": "韩旺乎 (Peanut) [置顶]",
+      "participants": [
+        "owner",
+        "peanut"
+      ],
+      "messages": [
+        {
+          "id": "kkt-peanut-s1-ask",
+          "senderId": "peanut",
+          "body": "相赫哥，听说2月3号大家要聚一下？我怕耽误你刚打完比赛休息呀。"
+        },
+        {
+          "id": "kkt-peanut-s2-stream",
+          "senderId": "peanut",
+          "body": "哥！我今天5点半多提早开播啦，刚刚在直播里不小心说了两次下播后要去你家过生日哈哈，我开完播就过来！"
+        },
+        {
+          "id": "kkt-peanut-s4-kitchen",
+          "senderId": "peanut",
+          "body": "哥，外面他们都在电脑前装DNF好吵，我还是来厨房看你做番茄意面吧～相赫哥做的番茄意面最好吃了！"
+        },
+        {
+          "id": "kkt-peanut-s6-morning",
+          "senderId": "peanut",
+          "body": "哥，昨晚真的太开心了！安蓓萨刷野那个细节也太帅了吧……还有天亮前你弹的钢琴，我一辈子都不会忘。下次还要来你家听你弹！"
+        }
+      ]
+    },
+    {
+      "id": "chat-wolf",
+      "app": "kakao",
+      "title": "Wolf (李在宛)",
+      "participants": [
+        "owner",
+        "wolf"
+      ],
+      "messages": [
+        {
+          "id": "kkt-wolf-s3-roast",
+          "senderId": "wolf",
+          "body": "旺乎想让我去？行吧我收拾一下过去。顺便吐槽一句，哥你现在21点多才想起来买蛋糕，江南百货早关门了！先看看你冰箱里有啥救急吧！"
+        }
+      ]
+    },
+    {
+      "id": "chat-t1-shareholders",
+      "app": "kakao",
+      "title": "T1股东群",
+      "participants": [
+        "owner",
+        "josh"
+      ],
+      "messages": [
+        {
+          "id": "kkt-josh-s3-ask",
+          "senderId": "josh",
+          "body": "相赫啊，刚听说T1大厨没接你电话？我正好在外面办事，你需要什么样的蛋糕，我马上帮你带过去！"
+        }
+      ]
+    },
+    {
+      "id": "chat-t1-chef",
+      "app": "kakao",
+      "title": "T1食堂大厨",
+      "participants": [
+        "owner",
+        "t1chef"
+      ],
+      "messages": [
+        {
+          "id": "kkt-chef-s3-missed",
+          "senderId": "owner",
+          "body": "大厨您好，请问现在食堂那边还有现成的生日蛋糕吗？（未读）"
         }
       ]
     }
   ],
   "content": {
-    "phone": [
+    "notes": [
       {
-        "id": "test-item-phone",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "contacts": [
+        "id": "note-schedule",
+        "title": "2026年2月比赛与商务日程",
+        "body": "1月31日：比赛结束，确认2月上旬赛程。\n2月1日-2月3日：休赛窗口（筹备旺乎生日派对）。\n2月4日：下午14:00 商务拍摄。",
+        "kind": "note",
+        "folder": "日程"
+      },
       {
-        "id": "test-item-contacts",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "photos": [
+        "id": "note-party-checklist",
+        "title": "2月3日旺乎生日派对清单",
+        "body": "[x] 邀请成员：Bang、Huni、Untara、Sky、志宣\n[x] 料理对决：番茄意面食材（参考拿坡里黑手党视频）\n[x] 游戏环节：DNF（地下城与勇士）、幸福工坊、桌游\n[x] 场地：家中最顶层客厅 & 游戏房调试\n（注：清单漏写了蛋糕与Wolf……）",
+        "kind": "note",
+        "folder": "派对筹备",
+        "hidden": true
+      },
       {
-        "id": "test-item-photos",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "camera": [
-      {
-        "id": "test-item-camera",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
+        "id": "note-cooking-score",
+        "title": "2月3日料理对决评分表",
+        "body": "1. 李相赫（番茄意面）：旺乎打分 100/100（“偏心也要给哥满分”），其余群友：92/100。\n2. Bang & Huni（辣炒年糕）：旺乎打分 85/100。\n3. Untara（泡菜煎饼）：78/100。",
+        "kind": "note",
+        "folder": "派对筹备",
+        "hidden": true
       }
     ],
     "safari": [
       {
-        "id": "test-item-safari",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
+        "id": "naver-search-s1-party",
+        "title": "NAVER 搜索：怎么办生日派对 / 生日惊喜怎么做",
+        "body": "热门回答：1. 提前确认寿星喜欢的食物；2. 准备惊喜蛋糕和蜡烛；3. 安排轻松的聚会游戏。",
         "kind": "text",
-        "meta": {}
-      }
-    ],
-    "notes": [
+        "folder": "NAVER 搜索历史",
+        "hidden": true
+      },
       {
-        "id": "test-item-notes",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
+        "id": "naver-search-s1-pasta",
+        "title": "NAVER 搜索：番茄意面做法 / 料理对决简单菜谱",
+        "body": "推荐视频：《黑白大厨·拿坡里黑手党》同款番茄罗勒意面教程——慢熬番茄酱底＋保留面汤乳化，简单又高级。",
         "kind": "text",
-        "meta": {}
-      }
-    ],
-    "calendar": [
+        "folder": "NAVER 搜索历史",
+        "hidden": true
+      },
       {
-        "id": "test-item-calendar",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
+        "id": "naver-search-s3-bakery",
+        "title": "NAVER 实时搜索（21:10）：附近未关门蛋糕店",
+        "body": "江南区百货商店蛋糕专柜均已于 20:00 闭店；周边个人烘焙坊大部分已打烊。",
         "kind": "text",
-        "meta": {}
-      }
-    ],
-    "mail": [
-      {
-        "id": "test-item-mail",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "clock": [
-      {
-        "id": "test-item-clock",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "reminders": [
-      {
-        "id": "test-item-reminders",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "files": [
-      {
-        "id": "test-item-files",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "music": [
-      {
-        "id": "test-item-music",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
+        "folder": "NAVER 实时搜索",
+        "hidden": true
       }
     ],
     "maps": [
       {
-        "id": "test-item-maps",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
+        "id": "map-faker-villa",
+        "title": "李相赫家别墅（最顶层客厅 / 游戏房）",
+        "body": "首尔江南区论岘洞。派对主场地：最顶层可俯瞰夜景并摆有钢琴，地下/二层为多人联机游戏房。",
         "kind": "text",
-        "meta": {}
+        "folder": "常用地点"
+      },
+      {
+        "id": "map-peanut-home",
+        "title": "路线：韩旺乎家 → 李相赫家别墅",
+        "body": "驾车约 18 分钟。旺乎下午 5 点半早早开播，下播后直接出发前来庆生。",
+        "kind": "text",
+        "folder": "行程路线",
+        "hidden": true
+      },
+      {
+        "id": "map-t1-hq",
+        "title": "T1 大楼（江南区宣陵路）",
+        "body": "21:15 尝试联系 T1 食堂大厨救急蛋糕，电话未接通，转而在 T1 股东群向安雄基求助。",
+        "kind": "text",
+        "folder": "行程路线",
+        "hidden": true
+      },
+      {
+        "id": "map-closed-bakery",
+        "title": "百货店蛋糕专柜（已打烊）",
+        "body": "营业时间：10:30 - 20:00（当前状态：已闭店）。Wolf：“哥你这个点找蛋糕当然关门了！”",
+        "kind": "text",
+        "folder": "附近搜索",
+        "hidden": true
       }
     ],
-    "weather": [
+    "phone": [
       {
-        "id": "test-item-weather",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
+        "id": "call-bang-s2",
+        "title": "裴俊植 (Bang)",
+        "body": "呼入通话（02分14秒）· 下午提前上门确认门禁密码与游戏房外设。",
+        "kind": "call",
+        "meta": {
+          "phone": "010-1996-0518"
+        },
+        "hidden": true
+      },
+      {
+        "id": "call-chef-s3",
+        "title": "T1食堂大厨",
+        "body": "未接来电（21:18）· 无人接听。",
+        "kind": "call",
+        "meta": {
+          "phone": "010-2026-0888"
+        },
+        "hidden": true
+      },
+      {
+        "id": "call-josh-s3",
+        "title": "安雄基 (Josh)",
+        "body": "呼入通话（01分08秒 · 21:35）· “买到草莓鲜奶油蛋糕了，15分钟后到你家！”",
+        "kind": "call",
+        "meta": {
+          "phone": "010-1989-1104"
+        },
+        "hidden": true
       }
     ],
-    "wallet": [
+    "photos": [
       {
-        "id": "test-item-wallet",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "health": [
+        "id": "photo-faker-ins-piano",
+        "title": "相赫的日常（钢琴角）",
+        "body": "平时发在 Ins/泡泡上的生活照：最顶层客厅的钢琴与窗外夜色。",
+        "kind": "image"
+      },
       {
-        "id": "test-item-health",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "find": [
+        "id": "photo-peanut-selfie",
+        "title": "旺乎发来的照片",
+        "body": "赛后笑着比耶的自拍，备忘写着“2月见”。",
+        "kind": "image"
+      },
       {
-        "id": "test-item-find",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "calculator": [
+        "id": "photo-fridge-cheese",
+        "title": "冰箱里的未拆封烤芝士",
+        "body": "21:16 在找不到蛋糕时，从冰箱深处翻出的未拆封冷冻烤芝士救急。",
+        "kind": "image",
+        "hidden": true
+      },
       {
-        "id": "test-item-calculator",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "settings": [
+        "id": "photo-rooftop-cake",
+        "title": "最顶层点蜡烛庆生瞬间",
+        "body": "21:50 安雄基带着蛋糕赶到，大家在李相赫家最顶层为旺乎点蜡烛、唱生日歌。",
+        "kind": "image",
+        "hidden": true
+      },
       {
-        "id": "test-item-settings",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "weibo": [
+        "id": "photo-kitchen-pasta",
+        "title": "厨房做番茄意面",
+        "body": "旺乎站在厨房门口拍的相赫哥煮意面背影，配文：专心煮面中。",
+        "kind": "image",
+        "hidden": true
+      },
       {
-        "id": "test-item-weibo",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "redbook": [
-      {
-        "id": "test-item-redbook",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "douyin": [
-      {
-        "id": "test-item-douyin",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "bilibili": [
-      {
-        "id": "test-item-bilibili",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "alipay": [
-      {
-        "id": "test-item-alipay",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "taobao": [
-      {
-        "id": "test-item-taobao",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "netease": [
-      {
-        "id": "test-item-netease",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "delivery": [
-      {
-        "id": "test-item-delivery",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "forum": [
-      {
-        "id": "test-item-forum",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "instagram": [
-      {
-        "id": "test-item-instagram",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "tiktok": [
-      {
-        "id": "test-item-tiktok",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
+        "id": "photo-ambessa-piano",
+        "title": "安蓓萨速刷 & 弹钢琴偷拍",
+        "body": "清晨群友偷拍：相赫哥刚演示完安蓓萨极致速刷打野，转身坐到钢琴前弹奏。",
+        "kind": "image",
+        "hidden": true
       }
     ],
     "twitter": [
       {
-        "id": "test-item-twitter",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
+        "id": "x-peanut-stream-s2",
+        "title": "@Peanut_fanclub 直播切片",
+        "body": "【2月3日 17:40】旺乎今天5点半多就提早开播了！直播里整整提了两次下播后要去相赫哥家过生日，看起来心情超好！",
         "kind": "text",
-        "meta": {}
+        "hidden": true
       }
     ],
-    "youtube": [
+    "instagram": [
       {
-        "id": "test-item-youtube",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
+        "id": "ins-faker-sub-s4",
+        "title": "小号 @sh_daily2026",
+        "body": "【快拍】试做的番茄意面成品图，右下角露出一只拿着叉子的手。",
         "kind": "text",
-        "meta": {}
-      }
-    ],
-    "snapchat": [
-      {
-        "id": "test-item-snapchat",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "facebook": [
-      {
-        "id": "test-item-facebook",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "reddit": [
-      {
-        "id": "test-item-reddit",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "spotify": [
-      {
-        "id": "test-item-spotify",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "netflix": [
-      {
-        "id": "test-item-netflix",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "pinterest": [
-      {
-        "id": "test-item-pinterest",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "threads": [
-      {
-        "id": "test-item-threads",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      },
-      {
-        "id": "test-threads-message-1",
-        "title": "测试会话1",
-        "body": "这是一条测试消息。",
-        "sender": "测试联系人1",
-        "folder": "私信"
-      },
-      {
-        "id": "test-threads-activity-1",
-        "title": "测试动态1",
-        "body": "这是一条测试回复动态。",
-        "sender": "测试用户1",
         "meta": {
-          "activityType": "reply"
-        }
+          "story": "true"
+        },
+        "hidden": true
       },
       {
-        "id": "test-threads-message-2",
-        "title": "测试会话2",
-        "body": "这是一条测试消息。",
-        "sender": "测试联系人2",
-        "folder": "私信"
-      },
-      {
-        "id": "test-threads-activity-2",
-        "title": "测试动态2",
-        "body": "这是一条测试回复动态。",
-        "sender": "测试用户2",
+        "id": "ins-peanut-s6",
+        "title": "@wangho98 快拍",
+        "body": "【清晨快拍】吃空的草莓蛋糕盘子＋游戏房通宵灯光：최고의 생일 🎂",
+        "kind": "text",
         "meta": {
-          "activityType": "reply"
-        }
-      },
-      {
-        "id": "test-threads-message-3",
-        "title": "测试会话3",
-        "body": "这是一条测试消息。",
-        "sender": "测试联系人3",
-        "folder": "私信"
-      },
-      {
-        "id": "test-threads-activity-3",
-        "title": "测试动态3",
-        "body": "这是一条测试回复动态。",
-        "sender": "测试用户3",
-        "meta": {
-          "activityType": "reply"
-        }
-      }
-    ],
-    "appstore": [
-      {
-        "id": "test-appstore",
-        "title": "测试内容",
-        "body": "这是一条测试内容。"
+          "story": "true"
+        },
+        "hidden": true
       }
     ]
   },
-  "variables": {},
-  "events": [],
-  "tests": []
+  "variables": {
+    "stage": 1,
+    "memoChecked": false,
+    "cakeType": ""
+  },
+  "events": [
+    {
+      "id": "start-game",
+      "label": "开局：2月1日惊喜群建群",
+      "type": "start",
+      "actions": [
+        {
+          "type": "notification",
+          "key": "",
+          "value": "KakaoTalk：旺乎生日惊喜群（Bang发来消息）"
+        }
+      ]
+    },
+    {
+      "id": "read-s1-group-init",
+      "label": "阶段一：阅读群聊开场",
+      "type": "event",
+      "event": "read",
+      "target": "kkt-group-init",
+      "next": [
+        "choice-s1-group"
+      ]
+    },
+    {
+      "id": "choice-s1-group",
+      "label": "阶段一：在旺乎生日惊喜群回复什么？",
+      "type": "choice",
+      "next": [
+        "s1-group-good",
+        "s1-group-care",
+        "be-1-solo-rank"
+      ]
+    },
+    {
+      "id": "be-1-solo-rank",
+      "label": "彩蛋BE 1：各自单排的 2 月 3 日",
+      "type": "ending",
+      "actions": [
+        {
+          "type": "ending",
+          "key": "",
+          "value": "彩蛋结局（游戏失败）《各自单排的 2 月 3 日》：你回了一句“随便，不行各自点外卖打排位吧”。Bang和Wolf当场吐槽散伙，生日派对还没开始就黄了。（关闭后仍可继续探索手机）"
+        }
+      ]
+    },
+    {
+      "id": "s1-group-good",
+      "label": "主线：冷幽默问大家意见",
+      "type": "action",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "kkt-group-s1-plan",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "kkt-group-s1-wolf-leave",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "naver-search-s1-party",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "naver-search-s1-pasta",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "note-party-checklist",
+          "value": true
+        },
+        {
+          "type": "notification",
+          "key": "",
+          "value": "备忘录：已生成《2月3日旺乎生日派对清单》，请先去备忘录核对"
+        }
+      ]
+    },
+    {
+      "id": "s1-group-care",
+      "label": "主线：主动提出在家办派对",
+      "type": "action",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "kkt-group-s1-plan",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "kkt-group-s1-wolf-leave",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "naver-search-s1-party",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "naver-search-s1-pasta",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "note-party-checklist",
+          "value": true
+        },
+        {
+          "type": "notification",
+          "key": "",
+          "value": "备忘录：已生成《2月3日旺乎生日派对清单》，请先去备忘录核对"
+        }
+      ]
+    },
+    {
+      "id": "read-s1-memo",
+      "label": "阶段一：填写并核对备忘录清单",
+      "type": "event",
+      "event": "read",
+      "target": "note-party-checklist",
+      "actions": [
+        {
+          "type": "variable",
+          "key": "memoChecked",
+          "value": true
+        },
+        {
+          "type": "notification",
+          "key": "",
+          "value": "KakaoTalk：韩旺乎 (Peanut) 发来私聊"
+        }
+      ]
+    },
+    {
+      "id": "read-s1-peanut",
+      "label": "阶段一：阅读旺乎私聊",
+      "type": "event",
+      "event": "read",
+      "target": "kkt-peanut-s1-ask",
+      "next": [
+        "choice-s1-peanut"
+      ]
+    },
+    {
+      "id": "choice-s1-peanut",
+      "label": "阶段一：怎么回复韩旺乎的私聊？",
+      "type": "choice",
+      "next": [
+        "s1-peanut-warm",
+        "be-2-boundary"
+      ]
+    },
+    {
+      "id": "be-2-boundary",
+      "label": "彩蛋BE 2：过度客气的边界感",
+      "type": "ending",
+      "actions": [
+        {
+          "type": "ending",
+          "key": "",
+          "value": "彩蛋结局（游戏失败）《过度客气的边界感》：你的回复太官方生分，瞬间触发了旺乎的J人边界感：“哥你刚打完比赛太累了，我还是不打扰了。”（关闭后仍可继续探索手机）"
+        }
+      ]
+    },
+    {
+      "id": "s1-peanut-warm",
+      "label": "阶段二解锁：2月3日下午预热",
+      "type": "action",
+      "actions": [
+        {
+          "type": "date",
+          "key": "",
+          "value": "2026-02-03"
+        },
+        {
+          "type": "time",
+          "key": "",
+          "value": "17:40"
+        },
+        {
+          "type": "variable",
+          "key": "stage",
+          "value": 2
+        },
+        {
+          "type": "unlock",
+          "key": "call-bang-s2",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "map-peanut-home",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "x-peanut-stream-s2",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "kkt-peanut-s2-stream",
+          "value": true
+        },
+        {
+          "type": "notification",
+          "key": "",
+          "value": "X & KakaoTalk：旺乎5点半早早开播，直播里两次提到下播去你家！"
+        }
+      ]
+    },
+    {
+      "id": "read-s2-peanut-stream",
+      "label": "阶段二完成：进入晚上9点蛋糕危机",
+      "type": "event",
+      "event": "read",
+      "target": "kkt-peanut-s2-stream",
+      "actions": [
+        {
+          "type": "time",
+          "key": "",
+          "value": "21:10"
+        },
+        {
+          "type": "variable",
+          "key": "stage",
+          "value": 3
+        },
+        {
+          "type": "unlock",
+          "key": "naver-search-s3-bakery",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "map-closed-bakery",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "map-t1-hq",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "photo-fridge-cheese",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "kkt-wolf-s3-roast",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "call-chef-s3",
+          "value": true
+        },
+        {
+          "type": "notification",
+          "key": "",
+          "value": "突发：旺乎想让Wolf来，且你们忘了买蛋糕！快看Wolf消息与NAVER Map"
+        }
+      ]
+    },
+    {
+      "id": "read-s3-wolf",
+      "label": "阶段三：联系Wolf并找T1大厨未果",
+      "type": "event",
+      "event": "read",
+      "target": "kkt-wolf-s3-roast",
+      "actions": [
+        {
+          "type": "unlock",
+          "key": "kkt-josh-s3-ask",
+          "value": true
+        },
+        {
+          "type": "notification",
+          "key": "",
+          "value": "KakaoTalk（T1股东群）：安雄基询问需要什么蛋糕"
+        }
+      ]
+    },
+    {
+      "id": "read-s3-josh",
+      "label": "阶段三：在T1股东群找安雄基带蛋糕",
+      "type": "event",
+      "event": "read",
+      "target": "kkt-josh-s3-ask",
+      "next": [
+        "choice-s3-cake"
+      ]
+    },
+    {
+      "id": "choice-s3-cake",
+      "label": "阶段三：让安雄基买哪款蛋糕救场？",
+      "type": "choice",
+      "next": [
+        "s3-cake-strawberry",
+        "be-3-wrong-cake"
+      ]
+    },
+    {
+      "id": "be-3-wrong-cake",
+      "label": "彩蛋BE 3：没有蛋糕的烤芝士之夜",
+      "type": "ending",
+      "actions": [
+        {
+          "type": "ending",
+          "key": "",
+          "value": "彩蛋结局（游戏失败）《没有蛋糕的烤芝士之夜》：你选了旺乎完全不爱的重口蛋糕，拆盒后大家面面相觑，最后只能尴尬地分食冰箱翻出的未拆封烤芝士。（关闭后仍可继续探索手机）"
+        }
+      ]
+    },
+    {
+      "id": "s3-cake-strawberry",
+      "label": "阶段三高潮：9-10点最顶层点蜡烛庆生",
+      "type": "action",
+      "actions": [
+        {
+          "type": "time",
+          "key": "",
+          "value": "21:50"
+        },
+        {
+          "type": "variable",
+          "key": "cakeType",
+          "value": "strawberry"
+        },
+        {
+          "type": "unlock",
+          "key": "call-josh-s3",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "photo-rooftop-cake",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "kkt-group-s3-cake-video",
+          "value": true
+        },
+        {
+          "type": "notification",
+          "key": "",
+          "value": "相册 & 群聊：最顶层点蜡烛、吹蜡烛庆生视频已保存！"
+        }
+      ]
+    },
+    {
+      "id": "read-s3-cake-video",
+      "label": "阶段四解锁：厨房看做饭与料理对决",
+      "type": "event",
+      "event": "read",
+      "target": "kkt-group-s3-cake-video",
+      "actions": [
+        {
+          "type": "time",
+          "key": "",
+          "value": "22:30"
+        },
+        {
+          "type": "variable",
+          "key": "stage",
+          "value": 4
+        },
+        {
+          "type": "unlock",
+          "key": "kkt-peanut-s4-kitchen",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "photo-kitchen-pasta",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "ins-faker-sub-s4",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "note-cooking-score",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "kkt-group-s4-cooking-war",
+          "value": true
+        },
+        {
+          "type": "notification",
+          "key": "",
+          "value": "私聊：大家在装DNF，韩旺乎跑到厨房看你做意面了"
+        }
+      ]
+    },
+    {
+      "id": "read-s4-kitchen",
+      "label": "阶段五解锁：通宵打幸福工坊",
+      "type": "event",
+      "event": "read",
+      "target": "kkt-peanut-s4-kitchen",
+      "actions": [
+        {
+          "type": "date",
+          "key": "",
+          "value": "2026-02-04"
+        },
+        {
+          "type": "time",
+          "key": "",
+          "value": "04:18"
+        },
+        {
+          "type": "variable",
+          "key": "stage",
+          "value": 5
+        },
+        {
+          "type": "unlock",
+          "key": "kkt-group-s5-allnighter",
+          "value": true
+        },
+        {
+          "type": "notification",
+          "key": "",
+          "value": "KakaoTalk：凌晨4点，游戏房幸福工坊通宵激战中"
+        }
+      ]
+    },
+    {
+      "id": "read-s5-allnighter",
+      "label": "阶段六解锁：展示安蓓萨刷野与弹钢琴",
+      "type": "event",
+      "event": "read",
+      "target": "kkt-group-s5-allnighter",
+      "actions": [
+        {
+          "type": "time",
+          "key": "",
+          "value": "06:05"
+        },
+        {
+          "type": "variable",
+          "key": "stage",
+          "value": 6
+        },
+        {
+          "type": "unlock",
+          "key": "kkt-group-s6-piano-spy",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "photo-ambessa-piano",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "ins-peanut-s6",
+          "value": true
+        },
+        {
+          "type": "unlock",
+          "key": "kkt-peanut-s6-morning",
+          "value": true
+        },
+        {
+          "type": "notification",
+          "key": "",
+          "value": "天亮了：群友偷拍了你弹钢琴与安蓓萨刷野，旺乎发来清晨私聊"
+        }
+      ]
+    },
+    {
+      "id": "read-s6-morning",
+      "label": "阶段六：阅读次日清晨私聊复盘",
+      "type": "event",
+      "event": "read",
+      "target": "kkt-peanut-s6-morning",
+      "next": [
+        "he-perfect-party"
+      ]
+    },
+    {
+      "id": "he-perfect-party",
+      "label": "主线完美通关：2月3日的专属安可",
+      "type": "ending",
+      "actions": [
+        {
+          "type": "ending",
+          "key": "",
+          "value": "主线完美通关《2月3日的专属安可》：从漏买蛋糕的惊险救场，到厨房里偏心的番茄意面、通宵的幸福工坊，再到天亮前安蓓萨速刷与最顶层的钢琴声——这场2月3日的生日惊喜圆满落幕。"
+        }
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "name": "be-1-solo-rank",
+      "steps": [
+        {
+          "event": "read",
+          "target": "kkt-group-init"
+        },
+        {
+          "choose": "be-1-solo-rank"
+        }
+      ],
+      "ending": "彩蛋结局（游戏失败）《各自单排的 2 月 3 日》：你回了一句“随便，不行各自点外卖打排位吧”。Bang和Wolf当场吐槽散伙，生日派对还没开始就黄了。（关闭后仍可继续探索手机）",
+      "expectUnlocked": []
+    },
+    {
+      "name": "be-2-boundary",
+      "steps": [
+        {
+          "event": "read",
+          "target": "kkt-group-init"
+        },
+        {
+          "choose": "s1-group-good"
+        },
+        {
+          "event": "read",
+          "target": "note-party-checklist"
+        },
+        {
+          "event": "read",
+          "target": "kkt-peanut-s1-ask"
+        },
+        {
+          "choose": "be-2-boundary"
+        }
+      ],
+      "ending": "彩蛋结局（游戏失败）《过度客气的边界感》：你的回复太官方生分，瞬间触发了旺乎的J人边界感：“哥你刚打完比赛太累了，我还是不打扰了。”（关闭后仍可继续探索手机）",
+      "expectUnlocked": [
+        "note-party-checklist",
+        "naver-search-s1-pasta"
+      ]
+    },
+    {
+      "name": "be-3-wrong-cake",
+      "steps": [
+        {
+          "event": "read",
+          "target": "kkt-group-init"
+        },
+        {
+          "choose": "s1-group-care"
+        },
+        {
+          "event": "read",
+          "target": "note-party-checklist"
+        },
+        {
+          "event": "read",
+          "target": "kkt-peanut-s1-ask"
+        },
+        {
+          "choose": "s1-peanut-warm"
+        },
+        {
+          "event": "read",
+          "target": "kkt-peanut-s2-stream"
+        },
+        {
+          "event": "read",
+          "target": "kkt-wolf-s3-roast"
+        },
+        {
+          "event": "read",
+          "target": "kkt-josh-s3-ask"
+        },
+        {
+          "choose": "be-3-wrong-cake"
+        }
+      ],
+      "ending": "彩蛋结局（游戏失败）《没有蛋糕的烤芝士之夜》：你选了旺乎完全不爱的重口蛋糕，拆盒后大家面面相觑，最后只能尴尬地分食冰箱翻出的未拆封烤芝士。（关闭后仍可继续探索手机）",
+      "expectUnlocked": [
+        "x-peanut-stream-s2",
+        "photo-fridge-cheese",
+        "kkt-josh-s3-ask"
+      ]
+    },
+    {
+      "name": "he-perfect-party",
+      "steps": [
+        {
+          "event": "read",
+          "target": "kkt-group-init"
+        },
+        {
+          "choose": "s1-group-good"
+        },
+        {
+          "event": "read",
+          "target": "note-party-checklist"
+        },
+        {
+          "event": "read",
+          "target": "kkt-peanut-s1-ask"
+        },
+        {
+          "choose": "s1-peanut-warm"
+        },
+        {
+          "event": "read",
+          "target": "kkt-peanut-s2-stream"
+        },
+        {
+          "event": "read",
+          "target": "kkt-wolf-s3-roast"
+        },
+        {
+          "event": "read",
+          "target": "kkt-josh-s3-ask"
+        },
+        {
+          "choose": "s3-cake-strawberry"
+        },
+        {
+          "event": "read",
+          "target": "kkt-group-s3-cake-video"
+        },
+        {
+          "event": "read",
+          "target": "kkt-peanut-s4-kitchen"
+        },
+        {
+          "event": "read",
+          "target": "kkt-group-s5-allnighter"
+        },
+        {
+          "event": "read",
+          "target": "kkt-peanut-s6-morning"
+        }
+      ],
+      "ending": "主线完美通关《2月3日的专属安可》：从漏买蛋糕的惊险救场，到厨房里偏心的番茄意面、通宵的幸福工坊，再到天亮前安蓓萨速刷与最顶层的钢琴声——这场2月3日的生日惊喜圆满落幕。",
+      "expectUnlocked": [
+        "note-party-checklist",
+        "x-peanut-stream-s2",
+        "photo-rooftop-cake",
+        "photo-kitchen-pasta",
+        "kkt-group-s5-allnighter",
+        "photo-ambessa-piano"
+      ]
+    }
+  ]
 }
