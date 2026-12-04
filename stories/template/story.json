@@ -155,32 +155,38 @@
         {
           "id": "kkt-group-s1-plan",
           "senderId": "jisun",
-          "body": "【Bang邀请朴志宣加入了群聊】大家好！我觉得可以搞个料理对决＋打游戏＋桌游！对吧大家？（没人提蛋糕的事）"
+          "body": "【Bang邀请朴志宣加入了群聊】大家好！我觉得可以搞个料理对决＋打游戏＋桌游！对吧大家？（没人提蛋糕的事）",
+          "hidden": true
         },
         {
           "id": "kkt-group-s1-wolf-leave",
           "senderId": "wolf",
-          "body": "2月3号我有事就不去了哈，祝你们玩得开心~（李在宛已退出群聊）"
+          "body": "2月3号我有事就不去了哈，祝你们玩得开心~（李在宛已退出群聊）",
+          "hidden": true
         },
         {
           "id": "kkt-group-s3-cake-video",
           "senderId": "huni",
-          "body": "【视频：9点40分·李相赫家最顶层客厅】雄基哥带着草莓蛋糕救场成功！大家围着蜡烛唱完生日歌，旺乎笑着一口吹灭了蜡烛！"
+          "body": "【视频：9点40分·李相赫家最顶层客厅】雄基哥带着草莓蛋糕救场成功！大家围着蜡烛唱完生日歌，旺乎笑着一口吹灭了蜡烛！",
+          "hidden": true
         },
         {
           "id": "kkt-group-s4-cooking-war",
           "senderId": "bang",
-          "body": "【料理对决结果出炉】大家都在装DNF，就相赫这小子一个人躲在厨房煮番茄意面！不过说实话，旺乎你打分也太偏心相赫了吧？！"
+          "body": "【料理对决结果出炉】大家都在装DNF，就相赫这小子一个人躲在厨房煮番茄意面！不过说实话，旺乎你打分也太偏心相赫了吧？！",
+          "hidden": true
         },
         {
           "id": "kkt-group-s5-allnighter",
           "senderId": "untara",
-          "body": "【凌晨04:18】全员回游戏房开黑《幸福工坊》！Wolf你不是说不来吗怎么比谁都精神？天快亮了再来一把！"
+          "body": "【凌晨04:18】全员回游戏房开黑《幸福工坊》！Wolf你不是说不来吗怎么比谁都精神？天快亮了再来一把！",
+          "hidden": true
         },
         {
           "id": "kkt-group-s6-piano-spy",
           "senderId": "wolf",
-          "body": "【凌晨06:05 · 偷拍视频】笑死，相赫哥趁天亮前在最顶层弹钢琴，刚还演示了一波安蓓萨极致速刷打野，旁边某人眼睛都要看直了。"
+          "body": "【凌晨06:05 · 偷拍视频】笑死，相赫哥趁天亮前在最顶层弹钢琴，刚还演示了一波安蓓萨极致速刷打野，旁边某人眼睛都要看直了。",
+          "hidden": true
         }
       ]
     },
@@ -196,22 +202,26 @@
         {
           "id": "kkt-peanut-s1-ask",
           "senderId": "peanut",
-          "body": "相赫哥，听说2月3号大家要聚一下？我怕耽误你刚打完比赛休息呀。"
+          "body": "相赫哥，听说2月3号大家要聚一下？我怕耽误你刚打完比赛休息呀。",
+          "hidden": true
         },
         {
           "id": "kkt-peanut-s2-stream",
           "senderId": "peanut",
-          "body": "哥！我今天5点半多提早开播啦，刚刚在直播里不小心说了两次下播后要去你家过生日哈哈，我开完播就过来！"
+          "body": "哥！我今天5点半多提早开播啦，刚刚在直播里不小心说了两次下播后要去你家过生日哈哈，我开完播就过来！",
+          "hidden": true
         },
         {
           "id": "kkt-peanut-s4-kitchen",
           "senderId": "peanut",
-          "body": "哥，外面他们都在电脑前装DNF好吵，我还是来厨房看你做番茄意面吧～相赫哥做的番茄意面最好吃了！"
+          "body": "哥，外面他们都在电脑前装DNF好吵，我还是来厨房看你做番茄意面吧～相赫哥做的番茄意面最好吃了！",
+          "hidden": true
         },
         {
           "id": "kkt-peanut-s6-morning",
           "senderId": "peanut",
-          "body": "哥，昨晚真的太开心了！安蓓萨刷野那个细节也太帅了吧……还有天亮前你弹的钢琴，我一辈子都不会忘。下次还要来你家听你弹！"
+          "body": "哥，昨晚真的太开心了！安蓓萨刷野那个细节也太帅了吧……还有天亮前你弹的钢琴，我一辈子都不会忘。下次还要来你家听你弹！",
+          "hidden": true
         }
       ]
     },
@@ -227,7 +237,8 @@
         {
           "id": "kkt-wolf-s3-roast",
           "senderId": "wolf",
-          "body": "旺乎想让我去？行吧我收拾一下过去。顺便吐槽一句，哥你现在21点多才想起来买蛋糕，江南百货早关门了！先看看你冰箱里有啥救急吧！"
+          "body": "旺乎想让我去？行吧我收拾一下过去。顺便吐槽一句，哥你现在21点多才想起来买蛋糕，江南百货早关门了！先看看你冰箱里有啥救急吧！",
+          "hidden": true
         }
       ]
     },
@@ -243,7 +254,8 @@
         {
           "id": "kkt-josh-s3-ask",
           "senderId": "josh",
-          "body": "相赫啊，刚听说T1大厨没接你电话？我正好在外面办事，你需要什么样的蛋糕，我马上帮你带过去！"
+          "body": "相赫啊，刚听说T1大厨没接你电话？我正好在外面办事，你需要什么样的蛋糕，我马上帮你带过去！",
+          "hidden": true
         }
       ]
     },
@@ -259,7 +271,8 @@
         {
           "id": "kkt-chef-s3-missed",
           "senderId": "owner",
-          "body": "大厨您好，请问现在食堂那边还有现成的生日蛋糕吗？（未读）"
+          "body": "大厨您好，请问现在食堂那边还有现成的生日蛋糕吗？（未读）",
+          "hidden": true
         }
       ]
     }
@@ -505,7 +518,11 @@
           "key": "",
           "value": "彩蛋结局（游戏失败）《各自单排的 2 月 3 日》：你回了一句“随便，不行各自点外卖打排位吧”。Bang和Wolf当场吐槽散伙，生日派对还没开始就黄了。（关闭后仍可继续探索手机）"
         },
-        { "type": "variable", "key": "lockedApps", "value": "" }
+        {
+          "type": "variable",
+          "key": "lockedApps",
+          "value": ""
+        }
       ]
     },
     {
@@ -543,8 +560,16 @@
           "key": "",
           "value": "备忘录：已生成《2月3日旺乎生日派对清单》，请先去备忘录核对"
         },
-        { "type": "variable", "key": "lockedApps", "value": "safari,maps,phone,photos,twitter,instagram,calendar,clock" },
-        { "type": "variable", "key": "lockHint", "value": "请先去《备忘录》填写并核对派对清单" }
+        {
+          "type": "variable",
+          "key": "lockedApps",
+          "value": "safari,maps,phone,photos,twitter,instagram,calendar,clock"
+        },
+        {
+          "type": "variable",
+          "key": "lockHint",
+          "value": "请先去《备忘录》填写并核对派对清单"
+        }
       ]
     },
     {
@@ -582,8 +607,16 @@
           "key": "",
           "value": "备忘录：已生成《2月3日旺乎生日派对清单》，请先去备忘录核对"
         },
-        { "type": "variable", "key": "lockedApps", "value": "safari,maps,phone,photos,twitter,instagram,calendar,clock" },
-        { "type": "variable", "key": "lockHint", "value": "请先去《备忘录》填写并核对派对清单" }
+        {
+          "type": "variable",
+          "key": "lockedApps",
+          "value": "safari,maps,phone,photos,twitter,instagram,calendar,clock"
+        },
+        {
+          "type": "variable",
+          "key": "lockHint",
+          "value": "请先去《备忘录》填写并核对派对清单"
+        }
       ]
     },
     {
@@ -594,6 +627,11 @@
       "target": "note-party-checklist",
       "actions": [
         {
+          "type": "unlock",
+          "key": "kkt-peanut-s1-ask",
+          "value": true
+        },
+        {
           "type": "variable",
           "key": "memoChecked",
           "value": true
@@ -603,8 +641,16 @@
           "key": "",
           "value": "KakaoTalk：韩旺乎 (Peanut) 发来私聊"
         },
-        { "type": "variable", "key": "lockedApps", "value": "" },
-        { "type": "variable", "key": "lockHint", "value": "" }
+        {
+          "type": "variable",
+          "key": "lockedApps",
+          "value": ""
+        },
+        {
+          "type": "variable",
+          "key": "lockHint",
+          "value": ""
+        }
       ]
     },
     {
@@ -636,7 +682,11 @@
           "key": "",
           "value": "彩蛋结局（游戏失败）《过度客气的边界感》：你的回复太官方生分，瞬间触发了旺乎的J人边界感：“哥你刚打完比赛太累了，我还是不打扰了。”（关闭后仍可继续探索手机）"
         },
-        { "type": "variable", "key": "lockedApps", "value": "" }
+        {
+          "type": "variable",
+          "key": "lockedApps",
+          "value": ""
+        }
       ]
     },
     {
@@ -737,6 +787,11 @@
           "type": "notification",
           "key": "",
           "value": "突发：旺乎想让Wolf来，且你们忘了买蛋糕！快看Wolf消息与NAVER Map"
+        },
+        {
+          "type": "unlock",
+          "key": "kkt-chef-s3-missed",
+          "value": true
         }
       ]
     },
@@ -788,7 +843,11 @@
           "key": "",
           "value": "彩蛋结局（游戏失败）《没有蛋糕的烤芝士之夜》：你选了旺乎完全不爱的重口蛋糕，拆盒后大家面面相觑，最后只能尴尬地分食冰箱翻出的未拆封烤芝士。（关闭后仍可继续探索手机）"
         },
-        { "type": "variable", "key": "lockedApps", "value": "" }
+        {
+          "type": "variable",
+          "key": "lockedApps",
+          "value": ""
+        }
       ]
     },
     {
